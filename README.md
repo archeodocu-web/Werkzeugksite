@@ -24,3 +24,36 @@ The built-in timer only rings while the app is open.
 GPS satellites are usually only received outdoors or near a window.
 The compass is disturbed by magnets and metal, including magnetic phone cases.
 Readings are estimates, not calibrated measurements. The radiation indicator is not a dosimeter and offers no protection.
+
+
+**Ton & Musik**
+- Frequenzgenerator
+- Spektrometer
+- Schallpegel
+- Musik (Gitarrenstimmgerät, Metronom, Stimmgabel)
+
+**Messen**
+- Lichtmesser
+- Magnetfeld
+- Wasserwaage
+- Strahlung (experimentell)
+- Lineal & Co (Lineal, Geodreieck, Einheitenrechner)
+
+**Notizen & Diktat**
+- Notizbuch
+- Diktiergerät
+
+**Unterwegs & Zeit**
+- Kompass & GPS
+- Uhr (Uhr, Stoppuhr, Timer, Wecker)
+- Stroboskop
+
+**Heimtechnik**
+- Akku & Ladekabel
+- SD-Karte testen
+- NFC-Leser
+- WLAN (Signal, Kanäle, Raumplan mit Stockwerken)
+- LED-Steuerung
+
+**Hobby**
+- Angelknoten (Palomar, verbesserter Clinch, Uni, Chirurgenschlaufe, Arbor)
